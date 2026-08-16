@@ -1,5 +1,0 @@
-{
-  "dataVersion": "2026.08.16-1",
-  "generatedAt": "2026-08-16",
-  "notes": "Bump dataVersion any time timeseries.json or kpis.json changes. The app compares this value against what it has cached locally and re-downloads the data files only when it differs."
-}
