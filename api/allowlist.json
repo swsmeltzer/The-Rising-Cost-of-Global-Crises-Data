@@ -1,0 +1,7 @@
+{
+  "_comment": "Add one entry per person you want to allow in. Use the exact email address tied to their Microsoft/OneDrive account (personal accounts use their outlook.com/hotmail/live/gmail-linked address; work accounts use their organizational email). Matching is case-insensitive. This file is read fresh on every login check, so changes take effect the next time someone signs in — no redeploy needed if you edit it directly in the Azure portal's file view, though pushing it through GitHub like the rest of the app is the more reliable way to update it.",
+  "allowedEmails": [
+    "example.person@outlook.com",
+    "another.person@company.com"
+  ]
+}

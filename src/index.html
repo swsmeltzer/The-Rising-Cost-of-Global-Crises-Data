@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Global Crisis Dashboard</title>
+<meta name="description" content="Natural disasters, food crises, and conflict-driven migration, 1970-2025 — offline-capable, with a scenario outlook.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#141311">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-root" id="appRoot">
+
+  <header class="app-head">
+    <div class="head-row">
+      <h1>Global Crisis Dashboard</h1>
+      <span class="sync-status" id="syncStatus">Loading…</span>
+      <button class="icon-btn" id="themeToggle" type="button">Theme</button>
+    </div>
+    <div class="search-wrap">
+      <input type="text" id="searchBox" placeholder="Search — e.g. refugees, Ukraine, fertilizer, disasters…" autocomplete="off" />
+      <span id="searchCount"></span>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="series" type="button">Time Series</button>
+      <button class="tab-btn" data-tab="kpis" type="button">Key Figures</button>
+    </div>
+  </header>
+
+  <div class="install-banner" id="installBanner">
+    <span>Install this app on your home screen for one-tap, offline access.</span>
+    <button id="installBtn" type="button">Install</button>
+  </div>
+
+  <main id="mainContent">
+    <div id="seriesPane"></div>
+    <div id="kpiPane" style="display:none;"></div>
+    <div class="empty-state" id="emptyState" style="display:none;">No matches. Try a different search term.</div>
+  </main>
+
+  <footer class="app-foot">
+    Data version <span id="dataVersionLabel">—</span> · Last synced <span id="lastSyncedLabel">—</span><br>
+    Source data compiled from EM-DAT, UNHCR, FSIN/GNAFC, WHO, Swiss Re, Munich Re, World Bank, IFPRI, FAO, and others — see the full dashboard for citations.
+  </footer>
+
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
